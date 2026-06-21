@@ -74,6 +74,7 @@ abstract class TextFormat{
 	public const MATERIAL_LAPIS = TextFormat::ESCAPE . "t";
 	public const MATERIAL_AMETHYST = TextFormat::ESCAPE . "u";
 	public const MATERIAL_RESIN = TextFormat::ESCAPE . "v";
+	public const PARTY_BLUE_COLOR = TextFormat::ESCAPE  . "w";
 
 	public const COLORS = [
 		self::BLACK => self::BLACK,
@@ -104,6 +105,7 @@ abstract class TextFormat{
 		self::MATERIAL_LAPIS => self::MATERIAL_LAPIS,
 		self::MATERIAL_AMETHYST => self::MATERIAL_AMETHYST,
 		self::MATERIAL_RESIN => self::MATERIAL_RESIN,
+	    self::PARTY_BLUE_COLOR => self::PARTY_BLUE,
 	];
 
 	public const OBFUSCATED = TextFormat::ESCAPE . "k";
@@ -255,6 +257,7 @@ abstract class TextFormat{
 				TextFormat::MATERIAL_LAPIS => "color:#20487a",
 				TextFormat::MATERIAL_AMETHYST => "color:#9a5cc5",
 				TextFormat::MATERIAL_RESIN => "color:#fc7812",
+				TextFormat::PARTY_BLUE_COLOR => "color:#8CB3FF",
 				TextFormat::BOLD => "font-weight:bold",
 				TextFormat::ITALIC => "font-style:italic",
 				default => null
